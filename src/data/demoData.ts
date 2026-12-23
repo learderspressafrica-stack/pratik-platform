@@ -1,0 +1,77 @@
+﻿import { CategoryItem, PartnerCompany, ProductItem } from '@/types/pratik';
+
+export const DEMO_CATEGORIES: CategoryItem[] = [
+  { id: 'cat-1', name: 'Électronique', slug: 'electronique', description: 'Appareils, modules et solutions connectées.', active: true },
+  { id: 'cat-2', name: 'Machines et équipements industriels', slug: 'machines-industrielles', description: 'Équipements de production et ateliers.', active: true },
+  { id: 'cat-3', name: 'Énergie solaire', slug: 'energie-solaire', description: 'Panneaux, onduleurs et stockage.', active: true },
+  { id: 'cat-4', name: 'Matériaux de construction', slug: 'materiaux-construction', description: 'Structures, quincaillerie et finitions.', active: true },
+  { id: 'cat-5', name: 'Équipements domestiques', slug: 'equipements-domestiques', description: 'Solutions durables pour la maison.', active: true },
+  { id: 'cat-6', name: 'Accessoires et composants', slug: 'accessoires-composants', description: 'Pièces détachées et connectique.', active: true },
+  { id: 'cat-7', name: 'Autres catégories', slug: 'autres', description: 'Approvisionnements spécialisés sur demande.', active: true },
+];
+
+export const DEMO_PRODUCTS: ProductItem[] = [
+  {
+    id: 'prod-1',
+    sku: 'PRK-DIR-001',
+    name: 'Kit Solaire Autonome PRATIK (Démo)',
+    slug: 'kit-solaire-autonome-pratik-demo',
+    type: 'pratik_direct',
+    categorySlug: 'energie-solaire',
+    shortDescription: 'Donnée de démonstration — Kit d’éclairage et charge multi-ports.',
+    description: 'Fiche de démonstration pour un produit vendu directement par PRATIK avec gestion de stock et panier.',
+    price: 185000,
+    currency: 'XOF',
+    stockQuantity: 14,
+    origin: 'À confirmer',
+    supplierName: 'PRATIK Direct',
+    leadTimeNote: 'Selon zone de livraison',
+    specs: { Tension: '12V / USB', Usage: 'Domestique & bureau', Garantie: 'À renseigner' },
+    isDemo: true,
+    published: true,
+  },
+  {
+    id: 'prod-2',
+    sku: 'PRK-PRT-002',
+    name: 'Ligne de Conditionnement Industrielle (Démo)',
+    slug: 'ligne-conditionnement-industrielle-demo',
+    type: 'partner_supplier',
+    categorySlug: 'machines-industrielles',
+    shortDescription: 'Donnée de démonstration — Équipement partenaire sur devis.',
+    description: 'Fiche de démonstration pour un produit partenaire. Aucun stock physique PRATIK n’est présumé.',
+    price: null,
+    currency: 'USD',
+    priceNote: 'Sur devis',
+    stockQuantity: null,
+    minOrderQty: 1,
+    origin: 'Chine (Partenaire démo)',
+    supplierName: 'Partenaire Industriel (Démo)',
+    leadTimeNote: 'Confirmé après étude du devis',
+    specs: { Alimentation: 'Triphasée', Mode: 'Semi-automatique', MOQ: '1 unité' },
+    isDemo: true,
+    published: true,
+  },
+];
+
+export const DEMO_PARTNERS: PartnerCompany[] = [
+  {
+    id: 'prt-1',
+    name: 'Shenzhen Sourcing Partner (Démo)',
+    country: 'Chine',
+    sector: 'Électronique & composants',
+    description: 'Fiche partenaire de démonstration à remplacer par vos entreprises vérifiées.',
+    verifiedDocsNote: 'Documents à vérifier dans l’espace admin',
+    isDemo: true,
+    visible: true,
+  },
+  {
+    id: 'prt-2',
+    name: 'Guangzhou Equipments Partner (Démo)',
+    country: 'Chine',
+    sector: 'Machines & énergie solaire',
+    description: 'Fiche partenaire de démonstration pour tests d’approvisionnement B2B.',
+    verifiedDocsNote: 'Documents à vérifier dans l’espace admin',
+    isDemo: true,
+    visible: true,
+  },
+];
